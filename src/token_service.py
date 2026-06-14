@@ -1,7 +1,7 @@
 from datetime import datetime, timedelta, timezone
 
 
-TOKEN_EXPIRE_MINUTES = 30
+TOKEN_EXPIRE_MINUTES = 60 * 24 * 7
 
 
 def create_token(user_id: str) -> dict:
